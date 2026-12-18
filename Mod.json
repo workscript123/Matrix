@@ -1,7 +1,7 @@
 {
     "maintenance_mode": false,
     "maintenance_message": "🔧 MAINTENANCE MODE 🔧\n\nApp is temporarily unavailable.\n\nExpected Completion: 24 Hour's\n\nPlease try again later.",
-    "current_version_code": 25,
+    "current_version_code": 26,
     "latest_version": "Bgmi 4.7.0",
     "message": "🔥 NEW UPDATE! 🔥\n\n• Aimbot Fixed\n• ESP Added\n• Anti-Ban Updated",
     "lib_url": "https://github.com/workscript123/Matrix/releases/download/Matrix/libLegal.so",
